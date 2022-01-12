@@ -15,4 +15,4 @@
 **使用此工具进行的任何操作皆需遵守相关规定，使用造成风险由您承担。**   
 
 ## 感谢
-感谢 [@Loskh](https://github.com/Loskh)[@Bluefissure](https://github.com/Bluefissure)[@DieMoe233](https://github.com/DieMoe233)等各位大佬的指点与付出。
+感谢 [@Loskh](https://github.com/Loskh) [@Bluefissure](https://github.com/Bluefissure) [@DieMoe233](https://github.com/DieMoe233) 等各位大佬的指点与付出。
