@@ -10,4 +10,5 @@
 <img width="600" src="https://github.com/Natsukage/Assets/blob/main/PostNamazu/images/%E8%81%94%E5%8A%A81.png"/>
 </details>
 
+> 注意：使用此方法调用邮差时，主界面中的“端口”“启动”“停止”“自动启动”选项皆不会生效。即使你没有点击启动，只要邮差已经加载，就会执行所有收到的Triggernometry的具名回调操作。想要彻底禁用邮差时，需要在ACT的插件列表中直接停用邮差本身。
 > 注意：随着Triggernometry的更新，选项的顺序、文字内容、翻译可能会发生变化，请以实际情况为准。
