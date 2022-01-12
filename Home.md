@@ -1,4 +1,5 @@
-**鲶鱼精邮差**是一个用于拓展ACT与相关插件的功能的插件。可以接收[Triggernometry](https://github.com/paissaheavyindustries/Triggernometry/)等插件传递的游戏文本指令，并投递至游戏内执行。  
+# 鲶鱼精邮差
+鲶鱼精邮差是一个用于拓展ACT与相关插件的功能的插件。可以接收[Triggernometry](https://github.com/paissaheavyindustries/Triggernometry/)等插件传递的游戏文本指令，并投递至游戏内执行。  
 
 ## 主要特性
 - 执行指令不会打断游戏内宏的运行，也不会污染聊天框历史记录。
