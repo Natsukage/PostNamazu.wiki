@@ -9,7 +9,7 @@
 <img width="600" src="https://github.com/Natsukage/Assets/blob/main/PostNamazu/images/%E8%81%94%E5%8A%A82.png"/>
 </details>
 
-邮差并不支持保存、导出标点等PaisleyPark的其他功能，也不支持团队标点。关于标点指令的具体格式，请参考[PaisleyPark](https://github.com/LeonBlade/PaisleyPark)的相关教程。
+邮差并不支持保存、导出标点等PaisleyPark的其他功能，也不支持团队标点。关于标点指令的具体格式，请参考[PaisleyPark](https://github.com/LeonBlade/PaisleyPark)的[相关教程](https://github.com/LeonBlade/PaisleyPark/wiki/Triggernometry-Support-for-Paisley-Park)。
 
 ### 标点暂存
 将`save`指令发送至鲶鱼精邮差的place方法可以令鲶鱼精邮差暂存当前场地标点。  
