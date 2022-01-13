@@ -1,9 +1,9 @@
 ## 使用方法
 
 * [安装方法](https://github.com/Natsukage/PostNamazu/wiki/%E5%AE%89%E8%A3%85%E6%96%B9%E6%B3%95)
-* [执行指令](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
-    * [具名回调方式](https://github.com/Natsukage/PostNamazu/wiki/%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95%EF%BC%88%E6%8E%A8%E8%8D%90%C2%B7%E9%80%82%E7%94%A8%E4%BA%8ETriggernometry%EF%BC%89)
-    * [HTTP请求方式](https://github.com/Natsukage/PostNamazu/wiki/%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95%EF%BC%88%E6%97%A7%C2%B7%E9%80%82%E7%94%A8%E4%BA%8E%E5%85%B6%E4%BB%96%E7%AC%AC%E4%B8%89%E6%96%B9%E5%B7%A5%E5%85%B7%EF%BC%89)
+* 执行指令  
+  * [具名回调方式](https://github.com/Natsukage/PostNamazu/wiki/%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95%EF%BC%88%E5%85%B7%E5%90%8D%E5%9B%9E%E8%B0%83%EF%BC%89)
+  * [HTTP请求方式](https://github.com/Natsukage/PostNamazu/wiki/%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95%EF%BC%88HTTP%E8%AF%B7%E6%B1%82%EF%BC%89)
 
 ## 支持指令
 
