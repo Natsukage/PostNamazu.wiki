@@ -1,6 +1,6 @@
 > 具名回调指令名称：`DoWaymarks`或`place`  
-> HTTP请求调用路径：`http://127.0.0.1:{你设置的端口}/place`  
-> 参数为PaisleyPark使用的标点Json字符串，例如`{"Name":"T","A":{"X":-63.199,"Y":18.0,"Z":-3.915,"ID":1,"Active":true}}`。
+OverlayPlugin回调指令：`callOverlayHandler({call:'PostNamazu', c:'place', p:'{标点指令}'});`  
+HTTP请求调用路径：`http://127.0.0.1:{你设置的端口}/place`，参数为PaisleyPark使用的标点Json字符串，例如`{"Name":"T","A":{"X":-63.199,"Y":18.0,"Z":-3.915,"ID":1,"Active":true}}`。
 
 使用place指令，可以通过邮差在游戏中进行本地标点。  
 本地标点功能兼容[PaisleyPark](https://github.com/LeonBlade/PaisleyPark)的标点格式，但是不会对场地ID、地图名等进行检查。只要端口号正确对应，无需修改即可继续使用原版PaisleyPark的标点指令。 
