@@ -1,8 +1,7 @@
 > 此方法仅限配合OverlayPlugin使用，CactBot等依托于OverlayPlugin应用也可以使用此方法调用邮差。
 
 > 类似于Triggernometry的具名回调方法，此方法只能接收来自同一ACT进程中的OverlayPlugin投递的指令，不能跨进程接收。  
-由于此方法不需要监听端口，因此不会与其他插件发生端口占用冲突。  
-并且在编写触发器时也不需要中也不需要特地设置端口，不会出现因为端口不匹配而无法运行的问题  
+由于此方法不需要监听端口，因此不会与其他插件发生端口占用冲突，也不会出现因为端口不匹配而无法运行的问题  
 因此配合OverlayPlugin使用时，更推荐使用此方法调用邮差  
 
 鲶鱼精邮差本身不需要进行任何特别设置，只需在ACT中加载并启用即可。  
@@ -14,8 +13,6 @@
 <summary>如图所示</summary>
 <img width="600" src="https://github.com/Natsukage/Assets/blob/main/PostNamazu/images/OverlayNamazu1.png"/>
 </details>
-
-
 
 ## 配合OverlayPlugin使用  
 
