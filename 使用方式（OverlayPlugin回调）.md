@@ -44,10 +44,28 @@ Options.Triggers.push({
       id: "PostNamazu Callback Test",
       netRegex: NetRegexes.gameNameLog({ line: "test", capture: false }),
       run: () => {
-        callOverlayHandler({ call: 'PostNamazu',c:'command',p:'/e 123'});//执行command操作，在默语频道显示文字
-        callOverlayHandler({ call: 'PostNamazu',c:'place',p:'{"Name":"T","A":{"X":0.0,"Y":0.0,"Z":0.0,"ID":0,"Active":false},"B":{"X":-63.199,"Y":18.0,"Z":-3.915,"ID":1,"Active":true}}'});//执行place操作，进行本地标点
+        callOverlayHandler({ call: 'PostNamazu', c: 'command', p: '/e 123' });
+          var waymark = {
+              Name: "T", //可以省略
+              A: {
+                  X: 0.0,
+                  Y: 0.0,
+                  Z: 0.0,
+                  ID: 0,
+                  Active: false
+              }, 
+              B: {
+                  X: -63.199,
+                  Y: 18.0,
+                  Z: -3.915,
+                  ID: 1,
+                  Active: true
+              }
+          };
+          callOverlayHandler({ call: 'PostNamazu', c: 'place', p: JSON.stringify(waymark)});//执行place操作，进行本地标点
+        // callOverlayHandler({ call: 'PostNamazu',c:'place',p:'{"Name":"T","A":{"X":0.0,"Y":0.0,"Z":0.0,"ID":0,"Active":false},"B":{"X":-63.199,"Y":18.0,"Z":-3.915,"ID":1,"Active":true}}'});//执行place操作，进行本地标点
       },
-      alarmText: "发送指令",  //TTS等其他触发器操作
+      alarmText: "发送指令",  
     },
   ],
 });
