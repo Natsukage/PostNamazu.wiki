@@ -2,7 +2,8 @@
 
 * [安装方法](https://github.com/Natsukage/PostNamazu/wiki/%E5%AE%89%E8%A3%85%E6%96%B9%E6%B3%95)
 * 执行指令  
-  * [具名回调方式](https://github.com/Natsukage/PostNamazu/wiki/%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95%EF%BC%88%E5%85%B7%E5%90%8D%E5%9B%9E%E8%B0%83%EF%BC%89)
+  * [Triggernometry具名回调方式](https://github.com/Natsukage/PostNamazu/wiki/%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95%EF%BC%88%E5%85%B7%E5%90%8D%E5%9B%9E%E8%B0%83%EF%BC%89)
+  * [OverlayPlugin回调方式](https://github.com/Natsukage/PostNamazu/wiki/%E4%BD%BF%E7%94%A8%E6%96%B9%E5%BC%8F%EF%BC%88OverlayPlugin%E5%9B%9E%E8%B0%83%EF%BC%89)
   * [HTTP请求方式](https://github.com/Natsukage/PostNamazu/wiki/%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95%EF%BC%88HTTP%E8%AF%B7%E6%B1%82%EF%BC%89)
 
 ## 支持指令
@@ -12,9 +13,9 @@
 
 ## 应用实例
 
-* [翻页宏](https://github.com/Natsukage/PostNamazu/wiki/%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95%EF%BC%88%E6%8E%A8%E8%8D%90%C2%B7%E9%80%82%E7%94%A8%E4%BA%8ETriggernometry%EF%BC%89)
-* [喊话宏](喊话宏)
-* [更多应用](更多)
+* [翻页宏](https://github.com/Natsukage/PostNamazu/wiki/%E5%BA%94%E7%94%A8%E5%9C%BA%E6%99%AF%E4%B8%BE%E4%BE%8B#%E7%BF%BB%E9%A1%B5%E5%AE%8F)
+* [喊话宏](https://github.com/Natsukage/PostNamazu/wiki/%E5%BA%94%E7%94%A8%E5%9C%BA%E6%99%AF%E4%B8%BE%E4%BE%8B#%E5%96%8A%E8%AF%9D%E5%AE%8F)
+* [更多应用](https://github.com/Natsukage/PostNamazu/wiki/%E5%BA%94%E7%94%A8%E5%9C%BA%E6%99%AF%E4%B8%BE%E4%BE%8B#%E6%9B%B4%E5%A4%9A%E8%BF%9B%E9%98%B6%E5%BA%94%E7%94%A8)
 
 ## 其他情报
 
