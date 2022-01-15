@@ -1,4 +1,4 @@
-> 此方法已经过时，建议使用前面提到的[具名回调方式](https://github.com/Natsukage/PostNamazu/wiki/%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95%EF%BC%88%E5%85%B7%E5%90%8D%E5%9B%9E%E8%B0%83%EF%BC%89)进行调用。  
+> 此方法已经过时，建议使用前面提到的[具名回调](https://github.com/Natsukage/PostNamazu/wiki/%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95%EF%BC%88%E5%85%B7%E5%90%8D%E5%9B%9E%E8%B0%83%EF%BC%89)以及[OverlayPlugin回调](https://github.com/Natsukage/PostNamazu/wiki/%E4%BD%BF%E7%94%A8%E6%96%B9%E5%BC%8F%EF%BC%88OverlayPlugin%E5%9B%9E%E8%B0%83%EF%BC%89)方式进行调用。  
 但是此方法依然可用，可以用于配合Triggernometry以外的其他应用,以及兼容使用老方法编写的触发器。  
 为避免和其他应用（例如PaisleyPark等）发生端口占用冲突，如无必要，则不建议再采用这种方式进行调用。  
 
