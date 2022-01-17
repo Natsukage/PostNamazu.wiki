@@ -4,8 +4,13 @@
 由于此方法不需要监听端口，因此不会与其他插件发生端口占用冲突，也不会出现因为端口不匹配而无法运行的问题  
 因此配合OverlayPlugin使用时，更推荐使用此方法调用邮差  
 
-鲶鱼精邮差本身不需要进行任何特别设置，只需在ACT中加载并启用即可。  
-需要注意，邮差的加载顺序必须位于**解析插件**与**OverlayPlugin**之后。否则将不会注册OverlayPlugin的回调动作。
+> OverlayPlugin回调仅支持2020年12月11日commit后编译的v0.16.5及以后版本，目前暂不支持咖啡ACT插件中心中的悬浮窗插件。  
+咖啡ACT自带的悬浮窗插件依然可以使用[HTTP请求方式](https://github.com/Natsukage/PostNamazu/wiki/%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95%EF%BC%88HTTP%E8%AF%B7%E6%B1%82%EF%BC%89)调用邮差。
+
+> 在没有安装OverlayPlugin的ACT环境中运行时，此功能将自动禁用。
+
+邮差本身不需要进行任何特别设置，只需在ACT中加载并启用即可。  
+需要注意，邮差的加载顺序需位于**解析插件**与**OverlayPlugin**之后。否则将不会注册OverlayPlugin的回调动作。
 
 当邮差正确注册OverlayPlugin的回调时，在OverlayPlugin的界面中将会看到一个名为鲶鱼精邮差的空白标签。
 
@@ -16,7 +21,7 @@
 
 ## 配合OverlayPlugin使用  
 
-在OverlayPlugin悬浮窗网页中引用OverlayPlugin的`common.min.js`。
+在网页中引用OverlayPlugin的`common.min.js`。
 ```HTML
 <script type="text/javascript" src="https://ngld.github.io/OverlayPlugin/assets/shared/common.min.js"></script>
 ```
@@ -27,13 +32,14 @@ callOverlayHandler()接收一个JSON字符串为参数，其中call固定为'Pos
 <input type="text" id="tcommand" value='/e 123'>
 <button type="button" onclick="callOverlayHandler({call:'PostNamazu', c:'command', p:tcommand.value});">command</button>
 ```
-按下按钮后，在游戏内看到默语频道的提示文字，即为配置成功。  
+在OverlayPlugin悬浮窗中添加网页，按下按钮后，在游戏内看到默语频道的提示文字，即为配置成功。  
 
-> 为简化测试步骤，可以直接新建悬浮窗并指定路径为`https://toys.senriakane.com/OverlayNamazuTest/`，刷新悬浮窗后即可直接进行测试。
+> 为简化测试步骤，可以直接新建悬浮窗并指定路径为`https://toys.senriakane.com/OverlayNamazuTest/`，刷新悬浮窗后即可进行测试。
 
 <img width="600" src="https://github.com/Natsukage/Assets/blob/main/PostNamazu/images/OverlayNamazu2.png"/>
 
 ## 配合Cactbot使用  
+
 在Cactbot的`\user\raidboss\`文件夹下新建任意后缀名为.js的文件。  
 输入以下内容：  
 ```JavaScript
@@ -71,7 +77,5 @@ Options.Triggers.push({
 });
 ```
 可以任意修改`run: ()`部分中的指令内容与顺序，保存并重载Cactbot后，在游戏中发送`/e test`，即可看到指令成功执行。
-
-可以看到，使用callOverlayHandler方式调用邮差远比fetch方式[通过HTTP请求调用邮差](https://github.com/Natsukage/PostNamazu/wiki/%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95%EF%BC%88HTTP%E8%AF%B7%E6%B1%82%EF%BC%89/#%E9%85%8D%E5%90%88cactbot%E4%BD%BF%E7%94%A8)简洁。
 
 > 注意：使用此方法调用邮差时，主界面中的“端口”“启动”“停止”“自动启动”选项皆不会生效。即使你没有点击启动，只要邮差已经加载，就会执行所有收到的OverlayPlugin的回调指令。
