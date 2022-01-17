@@ -1,6 +1,7 @@
-> 具名回调指令名称：`DoTextCommand`或`command`  
-OverlayPlugin回调指令：`callOverlayHandler({call:'PostNamazu', c:'command', p:'{文本指令内容}'});`  
-HTTP请求调用路径：`http://127.0.0.1:{你设置的端口}/command`，参数为你要执行的文本指令，例如`/e 123`。
+> OverlayPlugin回调指令：`callOverlayHandler({call:'PostNamazu', c:'command', p:'{文本指令内容}'});`  
+Triggernometry具名回调指令：`command`  
+HTTP请求调用路径：`http://127.0.0.1:{你设置的端口}/command`  
+文本指令内容为你要执行的文本指令，例如`/e 123`。
 
 使用command指令，可以通过鲶鱼精邮差在游戏中执行游戏内的[文本指令](https://ff14.huijiwiki.com/wiki/%E6%96%87%E6%9C%AC%E6%8C%87%E4%BB%A4)。
 
@@ -9,4 +10,4 @@ HTTP请求调用路径：`http://127.0.0.1:{你设置的端口}/command`，参�
 
 > 例如，当执行`/title 完美`指令时，会将角色的当前称号切换为“完美”。
  
-当发送的指令没有前缀时，和宏与游戏内聊天框内直接输入文字的效果一样，将会默认在角色的当前频道进行发言。
+当发送没有前缀的文本时，和在游戏聊天框内直接输入文字的效果一样，会直接在角色的当前频道进行发言。
