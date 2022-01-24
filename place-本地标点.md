@@ -1,7 +1,7 @@
 > OverlayPlugin回调指令：`callOverlayHandler({call:'PostNamazu', c:'place', p:'{标点指令内容}'});`  
 Triggernometry具名回调指令：`place`或`DoWaymarks`  
 HTTP请求调用路径：`http://127.0.0.1:{你设置的端口}/place`  
-标点指令内容为PaisleyPark所使用的标点Json字符串，例如`{"A":{"X":-63.199,"Y":18.0,"Z":-3.915,"ID":1,"Active":true}}`。
+标点指令内容为PaisleyPark所使用的标点Json字符串，例如`{"A":{"X":-63.199,"Y":18.0,"Z":-3.915,"Active":true}}`。
 
 使用place指令，可以通过邮差在游戏中进行本地标点。  
 本地标点功能兼容[PaisleyPark](https://github.com/LeonBlade/PaisleyPark)的标点格式，但是不会对场地ID、地图名等进行检查。  
@@ -12,6 +12,10 @@ HTTP请求调用路径：`http://127.0.0.1:{你设置的端口}/place`
 </details>
 
 邮差并不支持保存、导出标点等PaisleyPark的其他功能，也不支持小队标点。关于标点指令的具体格式，请参考PaisleyPark的[相关教程](https://github.com/LeonBlade/PaisleyPark/wiki/Triggernometry-Support-for-Paisley-Park)。
+
+邮差会自动忽略标点指令中的非必须元素，例如`{"A":{"Active":false},"B":{"X":-63.199,"Y":18.0,"Z":-3.915,"Active":true}}`将会取消A标点，标记B标点，同时不会改动其他标点的状态。
+
+> 由于"Active"默认值即为False，以上语句可以进一步缩写为`{"A":{},"B":{"X":-63.199,"Y":18.0,"Z":-3.915,"Active":true}}`
 
 ### 标点暂存
 将`save`指令发送至鲶鱼精邮差的place方法可以令鲶鱼精邮差暂存当前场地标点。  
