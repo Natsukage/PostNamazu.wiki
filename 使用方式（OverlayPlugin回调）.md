@@ -52,24 +52,18 @@ Options.Triggers.push({
       run: () => {
         callOverlayHandler({ call: 'PostNamazu', c: 'command', p: '/e 123' });
           var waymark = {
-              Name: "T", //可以省略
               A: {
-                  X: 0.0,
-                  Y: 0.0,
-                  Z: 0.0,
-                  ID: 0,
                   Active: false
               }, 
               B: {
                   X: -63.199,
                   Y: 18.0,
                   Z: -3.915,
-                  ID: 1,
                   Active: true
               }
           };
           callOverlayHandler({ call: 'PostNamazu', c: 'place', p: JSON.stringify(waymark)});//执行place操作，进行本地标点
-        // callOverlayHandler({ call: 'PostNamazu',c:'place',p:'{"Name":"T","A":{"X":0.0,"Y":0.0,"Z":0.0,"ID":0,"Active":false},"B":{"X":-63.199,"Y":18.0,"Z":-3.915,"ID":1,"Active":true}}'});//执行place操作，进行本地标点
+        // callOverlayHandler({ call: 'PostNamazu',c:'place',p:'{"A":{},"B":{"X":-63.199,"Y":18.0,"Z":-3.915,"Active":true}}'});//执行place操作，进行本地标点
       },
       alarmText: "发送指令",  
     },
