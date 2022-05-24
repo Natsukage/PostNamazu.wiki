@@ -26,3 +26,7 @@ HTTP请求调用路径：`http://127.0.0.1:{你设置的端口}/place`
 <summary>使用方法图例</summary>
 <img width="600" src="https://github.com/Natsukage/Assets/blob/main/PostNamazu/images/%E6%9A%82%E5%AD%98.png"/>
 </details>
+
+### 清空标点
+1.3.0.6版本后的邮差支持通过`clear`指令清空当前场地标点。使用方法和save、load相同。  
+此指令的效果和直接发送`{"A":{},"B":{},"C":{},"D":{},"One":{},"Two":{},"Three":{},"Four":{}}`没有任何区别。
