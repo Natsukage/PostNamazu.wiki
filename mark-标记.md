@@ -1,4 +1,5 @@
-`{
+```json
+{
   "ActorID": {
     "type": "integer"
   },
@@ -10,4 +11,5 @@
   "LocalOnly": {
     "type": "boolean"
   }
-}`
+}
+```
