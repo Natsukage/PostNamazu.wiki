@@ -10,7 +10,7 @@
 
 * [command 文本指令](https://github.com/Natsukage/PostNamazu/wiki/command-%E6%96%87%E6%9C%AC%E6%8C%87%E4%BB%A4)
 * [place 本地标点](https://github.com/Natsukage/PostNamazu/wiki/place-%E6%9C%AC%E5%9C%B0%E6%A0%87%E7%82%B9)
-
+* [mark 标记](https://github.com/Natsukage/PostNamazu/wiki/mark-%E6%A0%87%E8%AE%B0)
 ## 应用实例
 
 * [翻页宏](https://github.com/Natsukage/PostNamazu/wiki/%E5%BA%94%E7%94%A8%E5%9C%BA%E6%99%AF%E4%B8%BE%E4%BE%8B#%E7%BF%BB%E9%A1%B5%E5%AE%8F)
