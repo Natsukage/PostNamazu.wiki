@@ -7,6 +7,7 @@ HTTP请求调用路径：`http://127.0.0.1:{你设置的端口}/preset`
 
 使用preset指令，可以通过邮差将指定的标点预设写入游戏中的5个预设槽位。  
 写入预设功能兼容[PaisleyParkR](https://github.com/Loskh/PaisleyParkR)的标点格式，与[本地标点](https://github.com/Natsukage/PostNamazu/wiki/place-%E6%9C%AC%E5%9C%B0%E6%A0%87%E7%82%B9)不同的是，写入预设功能需要场地ID、地图名信息。  
+**使用此功能需要格外注意！如果载入的MAPID不合法（例如将国际服新地图的标点导入了国服的预设）可能会导致打开标点界面时游戏崩溃！ ** 
 只要端口号正确对应，无需修改即可继续使用[PaisleyParkR](https://github.com/Loskh/PaisleyParkR)的标点指令。 
 
 ### 指定预设槽位
