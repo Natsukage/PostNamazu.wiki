@@ -1,4 +1,4 @@
-# preset
+## 执行指令
 
 > OverlayPlugin 回调指令：`callOverlayHandler({call:'PostNamazu', c:'preset', p:'{标点指令内容}'});`  
 > Triggernometry 具名回调指令：`preset`或`DoInsertPreset`  
