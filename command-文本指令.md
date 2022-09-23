@@ -1,13 +1,15 @@
-> OverlayPlugin回调指令：`callOverlayHandler({call:'PostNamazu', c:'command', p:'{文本指令内容}'});`  
-Triggernometry具名回调指令：`command`  
-HTTP请求调用路径：`http://127.0.0.1:{你设置的端口}/command`  
-文本指令内容为你要执行的文本指令，例如`/e 123`。
+## 执行指令
+
+> OverlayPlugin 回调指令：`callOverlayHandler({call:'PostNamazu', c:'command', p:'{文本指令内容}'});`  
+> Triggernometry 具名回调指令：`command` 或 `DoTextCommand`  
+> HTTP 请求调用路径：`http://127.0.0.1:{你设置的端口}/command`  
+> 文本指令内容为你要执行的文本指令，例如`/e 123`。  
 
 使用command指令，可以通过鲶鱼精邮差在游戏中执行游戏内的[文本指令](https://ff14.huijiwiki.com/wiki/%E6%96%87%E6%9C%AC%E6%8C%87%E4%BB%A4)。
 
 使用邮差执行文本指令不会在游戏的聊天框历史中留下记录，也不会打断游戏内正在执行的宏。  
-邮差只能够执行最终幻想14自己支持的、可以在游戏内由宏或文本聊天栏输入并执行的指令。如`/em`(自定义情感动作) `/greet`(打招呼) `/focustarget`(显示焦点目标)等，不支持任何游戏本身不提供的文本指令。
+邮差只能够执行最终幻想14自己支持的、可以在游戏内由宏或文本聊天栏输入并执行的指令。如 `/em` (自定义情感动作) `/greet` (打招呼) `/focustarget` (显示焦点目标) 等，不支持任何游戏本身不提供的文本指令。
 
-> 例如，当执行`/title 完美`指令时，会将角色的当前称号切换为“完美”。
- 
+> 例如，当执行 `/title 完美` 指令时，会将角色的当前称号切换为“完美”。
+
 当发送没有前缀的文本时，和在游戏聊天框内直接输入文字的效果一样，会直接在角色的当前频道进行发言。
