@@ -12,6 +12,7 @@
 * [place 本地标点](https://github.com/Natsukage/PostNamazu/wiki/place-%E6%9C%AC%E5%9C%B0%E6%A0%87%E7%82%B9)
 * [mark 标记](https://github.com/Natsukage/PostNamazu/wiki/mark-%E6%A0%87%E8%AE%B0)
 * [preset 写入预设标点](https://github.com/Natsukage/PostNamazu/wiki/preset-%E5%86%99%E5%85%A5%E9%A2%84%E8%AE%BE%E6%A0%87%E7%82%B9)
+* [queue 队列执行指令](https://github.com/Natsukage/PostNamazu/wiki/queue-%E9%98%9F%E5%88%97%E6%89%A7%E8%A1%8C%E6%8C%87%E4%BB%A4)
 
 ## 应用实例
 
