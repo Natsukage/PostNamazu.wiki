@@ -1,11 +1,7 @@
-> 此方法仅限配合OverlayPlugin使用，CactBot等依托于OverlayPlugin应用也可以使用此方法调用邮差。
-
-> 类似于Triggernometry的具名回调方法，此方法只能接收来自同一ACT进程中的OverlayPlugin投递的指令，不能跨进程接收。  
+> 此方法仅限配合OverlayPlugin使用，CactBot等依托于OverlayPlugin应用也可以使用此方法调用邮差。  
+类似于Triggernometry的[具名回调](https://github.com/Natsukage/PostNamazu/wiki/%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95%EF%BC%88%E5%85%B7%E5%90%8D%E5%9B%9E%E8%B0%83%EF%BC%89)方法，此方法只能接收来自同一ACT进程中的OverlayPlugin投递的指令，不能跨进程接收。  
 由于此方法不需要监听端口，因此不会与其他插件发生端口占用冲突，也不会出现因为端口不匹配而无法运行的问题  
 因此配合OverlayPlugin使用时，更推荐使用此方法调用邮差  
-
-> OverlayPlugin回调仅支持2020年12月11日commit后编译的v0.16.5及以后版本，目前暂不支持咖啡ACT插件中心中的悬浮窗插件。  
-咖啡ACT自带的悬浮窗插件依然可以使用[HTTP请求方式](https://github.com/Natsukage/PostNamazu/wiki/%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95%EF%BC%88HTTP%E8%AF%B7%E6%B1%82%EF%BC%89)调用邮差。
 
 > 在没有安装OverlayPlugin的ACT环境中运行时，此功能将自动禁用。
 
