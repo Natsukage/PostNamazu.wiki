@@ -21,7 +21,7 @@
 ```HTML
 <script type="text/javascript" src="https://ngld.github.io/OverlayPlugin/assets/shared/common.min.js"></script>
 ```
-如果你的用户位于中国境内，推荐引用这里的镜像文件。
+如果你位于中国境内，推荐引用这里的镜像文件。
 ```HTML
 <script type="text/javascript" src="https://overlay.diemoe.net/common/common.min.js"></script>
 ```
