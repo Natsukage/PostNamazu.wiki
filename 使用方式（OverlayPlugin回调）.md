@@ -21,6 +21,10 @@
 ```HTML
 <script type="text/javascript" src="https://ngld.github.io/OverlayPlugin/assets/shared/common.min.js"></script>
 ```
+如果你的用户位于中国境内，推荐引用这里的镜像文件。
+```HTML
+<script type="text/javascript" src="https://overlay.diemoe.net/common/common.min.js"></script>
+```
 随后通过callOverlayHandler()方法将指令通过回调传递给邮差。
 callOverlayHandler()接收一个JSON字符串为参数，其中call固定为'PostNamazu'，c为指令类型，p为指令内容。  
 例如
@@ -46,22 +50,49 @@ Options.Triggers.push({
       id: "PostNamazu Callback Test",
       netRegex: NetRegexes.gameNameLog({ line: "test", capture: false }),
       run: () => {
-        callOverlayHandler({ call: 'PostNamazu', c: 'command', p: '/e 123' });
-          var waymark = {
-              A: {
-                  Active: false
-              }, 
-              B: {
-                  X: -63.199,
-                  Y: 18.0,
-                  Z: -3.915,
-                  Active: true
-              }
-          };
-          callOverlayHandler({ call: 'PostNamazu', c: 'place', p: JSON.stringify(waymark)});//执行place操作，进行本地标点
-        // callOverlayHandler({ call: 'PostNamazu',c:'place',p:'{"A":{},"B":{"X":-63.199,"Y":18.0,"Z":-3.915,"Active":true}}'});//执行place操作，进行本地标点
+        // command 文本指令
+        callOverlayHandler({ call: "PostNamazu", c: "command", p: "/e 123" });
+
+        // place 本地标点
+        // callOverlayHandler({
+        //   call: "PostNamazu",
+        //   c: "place",
+        //   p: JSON.stringify({ A: { Active: false }, B: { X: -63.199, Y: 18.0, Z: -3.915, Active: true } }),
+        // });
+
+        // mark 标记
+        // callOverlayHandler({
+        //   call: "PostNamazu",
+        //   c: "mark",
+        //   p: JSON.stringify({ ActorID: 0xe000000, Name: "王小明", MarkType: "attack2", LocalOnly: false }),
+        // });
+
+        // preset 写入预设标点
+        // callOverlayHandler({
+        //   call: "PostNamazu",
+        //   c: "preset",
+        //   p: JSON.stringify({
+        //     Name: "Slot5",
+        //     MapID: 676,
+        //     A: { X: -170.684, Y: -0.204, Z: 464.994, Active: true },
+        //     C: { X: -171.698, Y: 0.022, Z: 470.941, Active: true },
+        //   }),
+        // });
+
+        // queue 队列执行指令
+        // callOverlayHandler({
+        //   call: "PostNamazu",
+        //   c: "queue",
+        //   p: JSON.stringify([
+        //     { c: "qid", p: "test" },
+        //     { c: "command", p: "/e 111" },
+        //     { c: "command", p: "/e 222", d: 1000 },
+        //     { c: "stop", p: "test", d: 1000 },
+        //     { c: "command", p: "/e 333", d: 1000 },
+        //   ]),
+        // });
       },
-      alarmText: "发送指令",  
+      alarmText: "发送指令",
     },
   ],
 });
