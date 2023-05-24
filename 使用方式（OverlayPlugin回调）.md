@@ -48,55 +48,88 @@ Options.Triggers.push({
   triggers: [
     {
       id: "PostNamazu Callback Test",
-      netRegex: NetRegexes.gameNameLog({ line: "test", capture: false }),
-      run: () => {
+      netRegex: NetRegexes.gameNameLog({ line: "postnamazu", capture: false }),
+      promise: async (data) => {
+        const combatants = (await callOverlayHandler({ call: "getCombatants" })).combatants;
+        const player = combatants.find((v) => v.Name === data.me);
+
         // command 文本指令
+        callOverlayHandler({ call: "cactbotSay", text: "command" });
         callOverlayHandler({ call: "PostNamazu", c: "command", p: "/e 123" });
 
         // place 本地标点
-        // callOverlayHandler({
-        //   call: "PostNamazu",
-        //   c: "place",
-        //   p: JSON.stringify({ A: { Active: false }, B: { X: -63.199, Y: 18.0, Z: -3.915, Active: true } }),
-        // });
+        await wait(2000);
+        callOverlayHandler({ call: "cactbotSay", text: "place" });
+        callOverlayHandler({
+          call: "PostNamazu",
+          c: "place",
+          p: JSON.stringify({ A: { X: player.PosX, Y: player.PosZ, Z: player.PosY, Active: true } }),
+        });
 
         // mark 标记
-        // callOverlayHandler({
-        //   call: "PostNamazu",
-        //   c: "mark",
-        //   p: JSON.stringify({ ActorID: 0xe000000, Name: "王小明", MarkType: "attack2", LocalOnly: false }),
-        // });
+        await wait(2000);
+        callOverlayHandler({ call: "cactbotSay", text: "mark" });
+        callOverlayHandler({
+          call: "PostNamazu",
+          c: "mark",
+          p: JSON.stringify({ ActorID: player.ID, MarkType: "square", LocalOnly: false }),
+        });
 
         // preset 写入预设标点
-        // callOverlayHandler({
-        //   call: "PostNamazu",
-        //   c: "preset",
-        //   p: JSON.stringify({
-        //     Name: "Slot5",
-        //     MapID: 676,
-        //     A: { X: -170.684, Y: -0.204, Z: 464.994, Active: true },
-        //     C: { X: -171.698, Y: 0.022, Z: 470.941, Active: true },
-        //   }),
-        // });
+        await wait(2000);
+        callOverlayHandler({ call: "cactbotSay", text: "preset" });
+        callOverlayHandler({
+          call: "PostNamazu",
+          c: "preset",
+          p: JSON.stringify({
+            Name: "Slot5",
+            MapID: 676,
+            A: { X: -170.684, Y: -0.204, Z: 464.994, Active: true },
+            C: { X: -171.698, Y: 0.022, Z: 470.941, Active: true },
+          }),
+        });
 
         // queue 队列执行指令
-        // callOverlayHandler({
-        //   call: "PostNamazu",
-        //   c: "queue",
-        //   p: JSON.stringify([
-        //     { c: "qid", p: "test" },
-        //     { c: "command", p: "/e 111" },
-        //     { c: "command", p: "/e 222", d: 1000 },
-        //     { c: "stop", p: "test", d: 1000 },
-        //     { c: "command", p: "/e 333", d: 1000 },
-        //   ]),
-        // });
+        await wait(2000);
+        callOverlayHandler({ call: "cactbotSay", text: "queue" });
+        callOverlayHandler({
+          call: "PostNamazu",
+          c: "queue",
+          p: JSON.stringify([
+            { c: "qid", p: "PostNamazu Test" },
+            { c: "mark", p: JSON.stringify({ ActorID: player.ID, MarkType: "attack1", LocalOnly: true }), d: 1000 },
+            { c: "mark", p: JSON.stringify({ ActorID: player.ID, MarkType: "attack2", LocalOnly: true }), d: 1000 },
+            { c: "mark", p: JSON.stringify({ ActorID: player.ID, MarkType: "attack3", LocalOnly: true }), d: 1000 },
+            { c: "mark", p: JSON.stringify({ ActorID: player.ID, MarkType: "attack4", LocalOnly: true }), d: 1000 },
+            { c: "mark", p: JSON.stringify({ ActorID: player.ID, MarkType: "attack5", LocalOnly: true }), d: 1000 },
+            { c: "mark", p: JSON.stringify({ ActorID: player.ID, MarkType: "attack6", LocalOnly: true }), d: 1000 },
+            { c: "mark", p: JSON.stringify({ ActorID: player.ID, MarkType: "attack7", LocalOnly: true }), d: 1000 },
+            { c: "mark", p: JSON.stringify({ ActorID: player.ID, MarkType: "attack8", LocalOnly: true }), d: 1000 },
+            { c: "mark", p: JSON.stringify({ ActorID: player.ID, MarkType: "bind1", LocalOnly: true }), d: 1000 },
+            { c: "mark", p: JSON.stringify({ ActorID: player.ID, MarkType: "bind2", LocalOnly: true }), d: 1000 },
+            { c: "mark", p: JSON.stringify({ ActorID: player.ID, MarkType: "bind3", LocalOnly: true }), d: 1000 },
+            { c: "mark", p: JSON.stringify({ ActorID: player.ID, MarkType: "stop1", LocalOnly: true }), d: 1000 },
+            { c: "mark", p: JSON.stringify({ ActorID: player.ID, MarkType: "stop2", LocalOnly: true }), d: 1000 },
+            { c: "mark", p: JSON.stringify({ ActorID: player.ID, MarkType: "square", LocalOnly: true }), d: 1000 },
+            { c: "mark", p: JSON.stringify({ ActorID: player.ID, MarkType: "circle", LocalOnly: true }), d: 1000 },
+            { c: "mark", p: JSON.stringify({ ActorID: player.ID, MarkType: "cross", LocalOnly: true }), d: 1000 },
+            { c: "mark", p: JSON.stringify({ ActorID: player.ID, MarkType: "triangle", LocalOnly: true }), d: 1000 },
+          ]),
+        });
       },
-      alarmText: "发送指令",
     },
   ],
 });
+
+function wait(milliseconds) {
+  return new Promise((resolve) => {
+    setTimeout(() => {
+      resolve();
+    }, milliseconds);
+  });
+}
+
 ```
-可以任意修改`run: ()`部分中的指令内容与顺序，保存并重载Cactbot后，在游戏中发送`/e test`，即可看到指令成功执行。
+可以任意修改`run: ()`部分中的指令内容与顺序，保存并重载Cactbot后，在游戏中发送`/e postnamazu`，即可看到指令成功执行。
 
 > 注意：使用此方法调用邮差时，主界面中的“端口”“启动”“停止”“自动启动”选项皆不会生效。即使你没有点击启动，只要邮差已经加载，就会执行所有收到的OverlayPlugin的回调指令。
