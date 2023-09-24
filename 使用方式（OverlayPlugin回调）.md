@@ -6,7 +6,7 @@
 > 在没有安装OverlayPlugin的ACT环境中运行时，此功能将自动禁用。
 
 邮差本身不需要进行任何特别设置，只需在ACT中加载并启用即可。  
-需要注意，邮差的加载顺序需位于**解析插件**与**OverlayPlugin**之后。否则将不会注册OverlayPlugin的回调动作。
+需要注意，邮差的加载顺序需位于**解析插件**与**OverlayPlugin**之后。否则将不会注册OverlayPlugin的回调动作。对于新版本的OverlayPlugin，还有可能导致OverlayPlugin加载时报错。
 
 当邮差正确注册OverlayPlugin的回调时，在OverlayPlugin的界面中将会看到一个名为鲶鱼精邮差的空白标签。
 
@@ -132,4 +132,4 @@ function wait(milliseconds) {
 ```
 可以任意修改`run: ()`部分中的指令内容与顺序，保存并重载Cactbot后，在游戏中发送`/e postnamazu`，即可看到指令成功执行。
 
-> 注意：使用此方法调用邮差时，主界面中的“端口”“启动”“停止”“自动启动”选项皆不会生效。即使你没有点击启动，只要邮差已经加载，就会执行所有收到的OverlayPlugin的回调指令。
+> 注意：使用此方法调用邮差时，无关主界面中的“端口”“启动”“停止”“自动启动”选项的状态。即使你没有点击启动，只要邮差已经加载，就会执行所有收到的OverlayPlugin的回调指令。
