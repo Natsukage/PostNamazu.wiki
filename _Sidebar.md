@@ -24,4 +24,5 @@
 
 * [已知冲突](https://github.com/Natsukage/PostNamazu/wiki/%E5%B7%B2%E7%9F%A5%E5%86%B2%E7%AA%81)
 * [常见问题](https://github.com/Natsukage/PostNamazu/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
+* [增加功能](https://github.com/Natsukage/PostNamazu/wiki/%E5%A2%9E%E5%8A%A0%E5%8A%9F%E8%83%BD)
 * [编译指导](https://github.com/Natsukage/PostNamazu/wiki/%E7%BC%96%E8%AF%91%E6%8C%87%E5%AF%BC)
