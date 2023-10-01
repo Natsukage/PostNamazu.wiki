@@ -6,7 +6,7 @@
 > 标点指令内容为 PaisleyPark 所使用的标点 Json 字符串，例如`{"Name":"Slot5","MapID":676,"A":{"X":-170.684,"Y":-0.204,"Z":464.994,"Active":true},"C":{"X":-171.698,"Y":0.022,"Z":470.941,"Active":true}}`。  
 > 上面的预设是 71 级水滩村副本出发点的例子。通过亲信战友可以简单地进行测试。
 
-使用 preset 指令，可以通过邮差将指定的标点预设写入游戏中的 5 个预设槽位。  
+使用 preset 指令，可以通过邮差将指定的标点预设写入游戏中的 30 个预设槽位。  
 写入预设功能兼容[PaisleyParkR](https://github.com/Loskh/PaisleyParkR)的标点格式，与[本地标点](https://github.com/Natsukage/PostNamazu/wiki/place-%E6%9C%AC%E5%9C%B0%E6%A0%87%E7%82%B9)不同的是，写入预设功能需要场地 ID、地图名信息。  
 **使用此功能需要格外注意！如果载入的 MAPID 不合法（例如将国际服新地图的标点导入了国服的预设）可能会导致打开标点界面时游戏崩溃！**  
 只要端口号正确对应，无需修改即可继续使用[PaisleyParkR](https://github.com/Loskh/PaisleyParkR)的标点指令。
