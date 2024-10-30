@@ -2,9 +2,9 @@
 
 * [安装方法](https://github.com/Natsukage/PostNamazu/wiki/%E5%AE%89%E8%A3%85%E6%96%B9%E6%B3%95)
 * 执行指令  
-  * [Triggernometry具名回调方式](https://github.com/Natsukage/PostNamazu/wiki/%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95%EF%BC%88%E5%85%B7%E5%90%8D%E5%9B%9E%E8%B0%83%EF%BC%89)
-  * [OverlayPlugin回调方式](https://github.com/Natsukage/PostNamazu/wiki/%E4%BD%BF%E7%94%A8%E6%96%B9%E5%BC%8F%EF%BC%88OverlayPlugin%E5%9B%9E%E8%B0%83%EF%BC%89)
-  * [HTTP请求方式](https://github.com/Natsukage/PostNamazu/wiki/%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95%EF%BC%88HTTP%E8%AF%B7%E6%B1%82%EF%BC%89)
+  * [Triggernometry 具名回调方式](https://github.com/Natsukage/PostNamazu/wiki/%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95%EF%BC%88%E5%85%B7%E5%90%8D%E5%9B%9E%E8%B0%83%EF%BC%89)
+  * [OverlayPlugin 回调方式](https://github.com/Natsukage/PostNamazu/wiki/%E4%BD%BF%E7%94%A8%E6%96%B9%E5%BC%8F%EF%BC%88OverlayPlugin%E5%9B%9E%E8%B0%83%EF%BC%89)
+  * [HTTP 请求方式](https://github.com/Natsukage/PostNamazu/wiki/%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95%EF%BC%88HTTP%E8%AF%B7%E6%B1%82%EF%BC%89)
 
 ## 支持指令
 
