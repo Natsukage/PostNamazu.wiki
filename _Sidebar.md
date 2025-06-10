@@ -25,6 +25,7 @@
 * [编译指导](https://github.com/Natsukage/PostNamazu/wiki/%E7%BC%96%E8%AF%91%E6%8C%87%E5%AF%BC)
 * [增加模块](https://github.com/Natsukage/PostNamazu/wiki/%E5%A2%9E%E5%8A%A0%E6%A8%A1%E5%9D%97)
 * [内存扫描](https://github.com/Natsukage/PostNamazu/wiki/%E5%86%85%E5%AD%98%E6%89%AB%E6%8F%8F)
+* [I18n](https://github.com/Natsukage/PostNamazu/wiki/I18n%EF%BC%88%E5%A4%9A%E8%AF%AD%E8%A8%80%E6%94%AF%E6%8C%81%EF%BC%89)
 
 ## 其他情报
 
