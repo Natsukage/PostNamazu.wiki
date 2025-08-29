@@ -71,6 +71,6 @@
 
 ## 标点指令
 
-通过 [command 文本指令](https://github.com/Natsukage/PostNamazu/wiki/command-%E6%96%87%E6%9C%AC%E6%8C%87%E4%BB%A4) 功能执行 `/waymark preset` 指令，可以直接加载对应标点预设。需要注意的是此指令为游戏自带指令，不会突破游戏内的限制，在战斗中、副本 ID 不符等无法加载预设的情况下，此指令不会生效。  
+通过 [command 文本指令](https://github.com/Natsukage/PostNamazu/wiki/command-%E6%96%87%E6%9C%AC%E6%8C%87%E4%BB%A4) 功能执行 `/waymark preset` 指令，可以直接加载对应标点预设。需要注意的是此指令为游戏自带指令，不会突破游戏内的限制，在战斗中、副本 ID 不符、副本不支持预设标点（即便可以使用插件写入预设）等无法加载预设的情况下，此指令不会生效。  
 
 例如，在副本中执行`/waymark preset 2`，将会加载存储于第二个槽位的标点预设。
